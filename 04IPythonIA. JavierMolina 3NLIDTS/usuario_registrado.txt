@@ -1,0 +1,7 @@
+Nombre: Javier
+Apellido: Molina
+Edad: 18 años
+Estatura: 1.72
+Teléfono: 9614580061
+Género: Masculino
+----------------------------------------
